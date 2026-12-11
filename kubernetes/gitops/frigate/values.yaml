@@ -81,7 +81,7 @@ config: |
 image:
   repository: ghcr.io/blakeblackshear/frigate
   tag: 0.16.0
-
+runtimeClassName: runc
 resources:
   requests:
     cpu: 400m
