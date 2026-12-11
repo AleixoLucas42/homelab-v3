@@ -1,6 +1,9 @@
 envFromSecrets:
   - frigate-sec
 
+env:
+  NVIDIA_VISIBLE_DEVICES: "void"
+
 config: |
   logger:
     default: warning
